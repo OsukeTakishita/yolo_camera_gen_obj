@@ -51,3 +51,7 @@
 - HTML / CSS / JavaScript
 - [ONNX Runtime Web](https://onnxruntime.ai/docs/get-started/with-javascript/web.html)
 - YOLOv8互換のONNXモデル
+
+## ライセンス
+
+同梱のモデル（Ultralytics YOLOv8s）は AGPL-3.0、実行時に読み込む ONNX Runtime Web は MIT License です。詳細は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) と `licenses/` フォルダーを見てください。
